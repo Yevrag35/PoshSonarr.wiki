@@ -1,0 +1,1 @@
+Sonarr has the ability to specify a 'base Uri' for supporting reverse proxy situations.  During testing, it's been found that 
