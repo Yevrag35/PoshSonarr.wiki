@@ -105,7 +105,7 @@ Pipeline Input: False
 ```
 
 ### ProxyCredential
-Specifies a set of credentials in order to access the proxy.
+Specifies a set of credentials in order to access the proxy.  These can either be PSCredential or NetworkCredential objects.
 
 ```yaml
 Type: ProxyCredential
