@@ -28,7 +28,7 @@ Indicates to return only backups that of the selected type(s).
 
 ```yaml
 Type: BackupType[]
-Parameter Sets: Set 1
+Parameter Sets: _AllParameterSets
 Aliases: 
 
 Required: false
