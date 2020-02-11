@@ -18,7 +18,7 @@ Retrieves information about recent backups performed from within Sonarr.  Result
 ### EXAMPLE 1
 
 ```powershell
-C:\PS> Get-SonarrBackup -Tyep Scheduled, Update
+C:\PS> Get-SonarrBackup -Type Scheduled, Update
 ```
 
 ## PARAMETERS
