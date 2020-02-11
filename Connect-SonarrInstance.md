@@ -228,4 +228,4 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## OUTPUTS
 
-### MG.Sonarr.Results.StatusResult
+### MG.Sonarr.Results.Status
