@@ -135,6 +135,8 @@ Pipeline Input: False
 ### ApiKey
 The API key to use for authentication.  The key is 32, all lower-case, alphanumeric characters.  The key can be retrieved from your Sonarr website (Settings =\> General =\> Security), or in the "Config.xml" file in the AppData directory.
 
+The input can be a normal string and will be validated when cast to MG.Sonarr.ApiKey.
+
 ```yaml
 Type: ApiKey
 Parameter Sets: (All)
