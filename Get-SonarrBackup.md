@@ -5,7 +5,7 @@ Gets backup instance information from Sonarr.
 
 ## SYNTAX
 
-### Set 1
+### All Parameter Sets
 ```
 Get-SonarrBackup [[-Type] <BackupType[]>] [<CommonParameters>]
 ```
