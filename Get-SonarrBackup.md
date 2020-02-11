@@ -1,7 +1,7 @@
 # Get-SonarrBackup
 
 ## SYNOPSIS
-Gets backup instance information from Sonarr.
+Gets backup instances information from Sonarr.
 
 ## SYNTAX
 
