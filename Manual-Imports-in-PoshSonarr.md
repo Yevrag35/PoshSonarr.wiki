@@ -25,7 +25,7 @@ $mi
 
 Just like in the web interface, Sonarr will normally reject any unidentified episodes and state what the reason for the rejection was.  In this case, we have a rejection for the episode being of an "unknown series".  In the web UI, this would be where you'd fill the information manually: selecting the series, picking the season, and finally, picking the episode number.  After setting all that, Sonarr will allow you to import the episode.
 
-In the PowerShell module, this is all accomplished through modify the returned object.
+In the PowerShell module, this is all accomplished through modifying the returned object.
 
 So, in reality, because the 'series' is unknown to Sonarr, we have to go add it first.  In this example, the series is "Re:ZERO -Starting Life in Another World-".  We'll add it to Sonarr with the following commands:
 
