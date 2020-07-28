@@ -75,7 +75,7 @@ $mi.IsReadyToPost()
 
 ## Invoke-SonarrManualImport
 
-Our manual import episode is ready to go.  We now use the above command to import it into Sonarr.  It can either be piped or tacked on as an explicit parameter:
+Our manual import episode is ready to go.  We now use the above command to import it into Sonarr.  It can either be piped or tacked on as an explicit parameter.  Either way, all manual imports objects will be batched together into 1 issued command.
 
 ```powershell
 $mi | Invoke-SonarrManualImport 
